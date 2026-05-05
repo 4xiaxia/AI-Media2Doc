@@ -21,7 +21,7 @@
     "idb": "^8.0.2",
     "lottie-web-vue": "^2.0.7",
     "markdown-it": "^14.1.0",
-    "multer": "^1.4.5-lts.1",
+    "multer": "^2.1.1",
     "simple-mind-map": "^0.13.1-fix.2",
     "spark-md5": "^3.0.2",
     "vue": "^3.5.13"
